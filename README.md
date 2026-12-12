@@ -171,3 +171,24 @@ Developed as a data analytics portfolio project.
 [Download Power BI Dashboard (PDF)](powerbi/Customer_Churn_Retention_Dashboard.pdf)
 
 [Download Interactive Dashboard (PBIX)](powerbi/Customer_Churn_Retention_Dashboard.pbix)
+## Python Analysis Visualizations
+
+### Churn Analysis
+
+![Churn by Contract](images/churn_by_contract.png)
+
+![Churn by Tenure Group](images/churn_by_tenure_group.png)
+
+![Churn by Payment Method](images/churn_by_payment_method.png)
+
+![Churn by Internet Service](images/churn_by_internet_service.png)
+
+![Churn by Senior Citizen](images/churn_by_senior_citizen.png)
+
+![Churn by Tech Support](images/churn_by_tech_support.png)
+
+![Churn by Online Security](images/churn_by_online_security.png)
+
+![Churn by Online Backup](images/churn_by_online_backup.png)
+
+![Churn by Device Protection](images/churn_by_device_protection.png)
