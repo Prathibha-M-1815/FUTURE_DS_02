@@ -173,22 +173,35 @@ Developed as a data analytics portfolio project.
 [Download Interactive Dashboard (PBIX)](powerbi/Customer_Churn_Retention_Dashboard.pbix)
 ## Python Analysis Visualizations
 
-### Churn Analysis
+### Churn Distribution
+![Churn Distribution](images/churn_distribution.png)
 
+### Churn by Contract
 ![Churn by Contract](images/churn_by_contract.png)
 
+### Churn by Tenure Group
 ![Churn by Tenure Group](images/churn_by_tenure_group.png)
 
+### Churn by Payment Method
 ![Churn by Payment Method](images/churn_by_payment_method.png)
 
+### Churn by Internet Service
 ![Churn by Internet Service](images/churn_by_internet_service.png)
 
+### Churn by Senior Citizen
 ![Churn by Senior Citizen](images/churn_by_senior_citizen.png)
 
+### Churn by Tech Support
 ![Churn by Tech Support](images/churn_by_tech_support.png)
 
+### Churn by Online Security
 ![Churn by Online Security](images/churn_by_online_security.png)
 
+### Churn by Online Backup
 ![Churn by Online Backup](images/churn_by_online_backup.png)
 
+### Churn by Device Protection
 ![Churn by Device Protection](images/churn_by_device_protection.png)
+
+### Monthly Charges by Churn
+![Monthly Charges by Churn](images/monthly_charges_by_churn.png)
