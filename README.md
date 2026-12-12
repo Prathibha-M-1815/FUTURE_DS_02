@@ -158,3 +158,16 @@ powerbi/Customer_Churn_Retention_Dashboard.pbix
 ---
 
 Developed as a data analytics portfolio project.
+
+## Power BI Dashboard Preview
+
+### Executive Overview
+![Executive Overview](images/executive_overview.png)
+
+### Churn Drivers
+![Churn Drivers](images/churn_drivers.png)
+
+### Download Dashboard
+[Download Power BI Dashboard (PDF)](powerbi/Customer_Churn_Retention_Dashboard.pdf)
+
+[Download Interactive Dashboard (PBIX)](powerbi/Customer_Churn_Retention_Dashboard.pbix)
